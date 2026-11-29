@@ -3,7 +3,7 @@ const productos = [];
 
 function registrarProducto(nombre, precio, existencia) {
   const producto = {
-    id: productos.length + 1,
+    id: productos.length + 100,
     nombre,
     precio,
     existencia,
