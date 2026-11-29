@@ -1,0 +1,10 @@
+# Archivos de configuración sensible
+.env
+
+# Dependencias
+node_modules/
+
+# Registros y archivos generados
+*.log
+dist/
+build/
