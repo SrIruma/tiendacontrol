@@ -20,3 +20,5 @@ Sistema web para controlar el inventario y las ventas de una tienda pequeña.
 ## Versiones
 
 Las versiones estables se marcan con etiquetas anotadas sobre `main`: `v1.0.0`, `v1.0.1`, etc.
+
+La corrección del cálculo del total en ventas se publicó en `v1.0.1` y también se integró en `develop`.
